@@ -25,7 +25,7 @@
   # -D FLAG=VALUE
   #
 
-  DEFINE DEBUG_PRINT_ERROR_LEVEL = 0x8000004F
+  DEFINE DEBUG_PRINT_ERROR_LEVEL = 0x80000002
   DEFINE USER_PROVIDED_DTB       = FALSE
 
 #
@@ -388,6 +388,12 @@ DEFINE NETWORK_HTTP_BOOT_ENABLE       = FALSE
 [PcdsDynamicDefault.common]
   gEfiMdePkgTokenSpaceGuid.PcdPlatformBootTimeOut|3
 
+  #
+  # Boot discovery policy: connect ALL devices (UFS/SCSI/FAT) at boot so
+  # bootable partitions are enumerated without manual UI selection.
+  # 0=Minimal 1=Connect Net 2=Connect All
+  gEfiMdeModulePkgTokenSpaceGuid.PcdBootDiscoveryPolicy|2
+
   gArmTokenSpaceGuid.PcdSystemMemorySize|0x80000000
 
   #
@@ -544,6 +550,10 @@ DEFINE NETWORK_HTTP_BOOT_ENABLE       = FALSE
   MdeModulePkg/Universal/DisplayEngineDxe/DisplayEngineDxe.inf
   MdeModulePkg/Universal/SetupBrowserDxe/SetupBrowserDxe.inf
   MdeModulePkg/Universal/DriverHealthManagerDxe/DriverHealthManagerDxe.inf
+  #
+  # Boot Manager Policy (ConnectDeviceClass for BootDiscoveryPolicy)
+  #
+  MdeModulePkg/Universal/BootManagerPolicyDxe/BootManagerPolicyDxe.inf
   MdeModulePkg/Universal/BdsDxe/BdsDxe.inf
   MdeModulePkg/Logo/LogoDxe.inf
   MdeModulePkg/Application/UiApp/UiApp.inf {
