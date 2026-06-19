@@ -1,0 +1,28 @@
+## @file
+#  Reserve the Nord secure/firmware DRAM carveout from the OS-visible memory map.
+#
+#  Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.<BR>
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+##
+
+[Defines]
+  INF_VERSION                    = 1.30
+  BASE_NAME                      = Iq10ReservedMemoryDxe
+  FILE_GUID                      = f4c6378e-6b29-4d83-a83c-739d1878c0e2
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = Iq10ReservedMemoryEntryPoint
+
+[Sources]
+  Iq10ReservedMemoryDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  DebugLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+
+[Depex]
+  TRUE

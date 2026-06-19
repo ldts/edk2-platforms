@@ -554,6 +554,11 @@ DEFINE NETWORK_HTTP_BOOT_ENABLE       = FALSE
   # Boot Manager Policy (ConnectDeviceClass for BootDiscoveryPolicy)
   #
   MdeModulePkg/Universal/BootManagerPolicyDxe/BootManagerPolicyDxe.inf
+
+  #
+  # Reserve the Nord secure/firmware DRAM carveout from the OS memory map
+  #
+  Platform/Qualcomm/Iq10Evk/Drivers/Iq10ReservedMemoryDxe/Iq10ReservedMemoryDxe.inf
   MdeModulePkg/Universal/BdsDxe/BdsDxe.inf
   MdeModulePkg/Logo/LogoDxe.inf
   MdeModulePkg/Application/UiApp/UiApp.inf {

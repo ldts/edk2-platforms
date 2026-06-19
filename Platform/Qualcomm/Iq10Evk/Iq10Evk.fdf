@@ -117,6 +117,8 @@ READ_LOCK_STATUS   = TRUE
   INF FatPkg/EnhancedFatDxe/Fat.inf
   # Boot Manager Policy driver (drives connect-all per PcdBootDiscoveryPolicy)
   INF MdeModulePkg/Universal/BootManagerPolicyDxe/BootManagerPolicyDxe.inf
+  # Reserve Nord secure/firmware DRAM carveout from the OS memory map
+  INF Platform/Qualcomm/Iq10Evk/Drivers/Iq10ReservedMemoryDxe/Iq10ReservedMemoryDxe.inf
   INF MdeModulePkg/Universal/Disk/UnicodeCollation/EnglishDxe/EnglishDxe.inf
   INF MdeModulePkg/Universal/Disk/UdfDxe/UdfDxe.inf
 
