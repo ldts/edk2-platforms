@@ -119,6 +119,7 @@ READ_LOCK_STATUS   = TRUE
   INF MdeModulePkg/Universal/BootManagerPolicyDxe/BootManagerPolicyDxe.inf
   # Reserve Nord secure/firmware DRAM carveout from the OS memory map
   INF Platform/Qualcomm/Iq10Evk/Drivers/Iq10ReservedMemoryDxe/Iq10ReservedMemoryDxe.inf
+  INF Platform/Qualcomm/Iq10Evk/Drivers/Iq10MemoryDxe/Iq10MemoryDxe.inf
   INF MdeModulePkg/Universal/Disk/UnicodeCollation/EnglishDxe/EnglishDxe.inf
   INF MdeModulePkg/Universal/Disk/UdfDxe/UdfDxe.inf
 

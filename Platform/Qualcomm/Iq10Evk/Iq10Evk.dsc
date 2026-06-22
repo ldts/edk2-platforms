@@ -151,6 +151,7 @@ DEFINE NETWORK_HTTP_BOOT_ENABLE       = FALSE
   TimerLib|ArmPkg/Library/ArmArchTimerLib/ArmArchTimerLib.inf
 
   ArmPlatformLib|Silicon/Qualcomm/KodiakPkg/Library/KodiakLib/KodiakLib.inf
+  RamPartitionTableLib|Silicon/Qualcomm/KodiakPkg/Library/RamPartitionTableLib/RamPartitionTableLib.inf
 
   CapsuleLib|MdeModulePkg/Library/DxeCapsuleLibNull/DxeCapsuleLibNull.inf
   BootLogoLib|MdeModulePkg/Library/BootLogoLib/BootLogoLib.inf
@@ -340,6 +341,7 @@ DEFINE NETWORK_HTTP_BOOT_ENABLE       = FALSE
 
   # System Memory Base -- fixed
   gArmTokenSpaceGuid.PcdSystemMemoryBase|0x80000000
+  gQcomKodiakPlatformTokenSpaceGuid.PcdSmemBaseAddress|0x89B00000
 
   # CPU information
   gArmPlatformTokenSpaceGuid.PcdCoreCount|8
@@ -559,6 +561,7 @@ DEFINE NETWORK_HTTP_BOOT_ENABLE       = FALSE
   # Reserve the Nord secure/firmware DRAM carveout from the OS memory map
   #
   Platform/Qualcomm/Iq10Evk/Drivers/Iq10ReservedMemoryDxe/Iq10ReservedMemoryDxe.inf
+  Platform/Qualcomm/Iq10Evk/Drivers/Iq10MemoryDxe/Iq10MemoryDxe.inf
   MdeModulePkg/Universal/BdsDxe/BdsDxe.inf
   MdeModulePkg/Logo/LogoDxe.inf
   MdeModulePkg/Application/UiApp/UiApp.inf {

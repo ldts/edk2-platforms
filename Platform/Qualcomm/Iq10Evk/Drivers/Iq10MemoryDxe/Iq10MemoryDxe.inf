@@ -1,0 +1,43 @@
+#/** @file
+#
+#  Surface the board's full DRAM to the OS from the SMEM RAM partition table.
+#
+#  Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+#*/
+
+[Defines]
+  INF_VERSION                    = 1.30
+  BASE_NAME                      = Iq10MemoryDxe
+  FILE_GUID                      = 2d9a6c4f-0e57-4b13-9f6a-7c2e9b143a5d
+  MODULE_TYPE                    = DXE_DRIVER
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = Iq10MemoryDxeEntry
+
+[Sources]
+  Iq10MemoryDxe.c
+
+[Packages]
+  ArmPkg/ArmPkg.dec
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  Silicon/Qualcomm/KodiakPkg/KodiakPkg.dec
+
+[LibraryClasses]
+  BaseLib
+  DebugLib
+  DxeServicesTableLib
+  PcdLib
+  RamPartitionTableLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+
+[Pcd]
+  gArmTokenSpaceGuid.PcdSystemMemoryBase
+  gArmTokenSpaceGuid.PcdSystemMemorySize
+  gQcomKodiakPlatformTokenSpaceGuid.PcdSmemBaseAddress
+
+[Depex]
+  gEfiCpuArchProtocolGuid
