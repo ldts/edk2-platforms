@@ -1,0 +1,28 @@
+#/** @file
+#
+#  Qualcomm SMEM usable-RAM-partition-table reader.
+#
+#  Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+#
+#  SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+#*/
+
+[Defines]
+  INF_VERSION                    = 1.30
+  BASE_NAME                      = RamPartitionTableLib
+  FILE_GUID                      = 8f5c1e30-6b2a-4d91-a7e4-1c8b6f0d2a53
+  MODULE_TYPE                    = BASE
+  VERSION_STRING                 = 1.0
+  LIBRARY_CLASS                  = RamPartitionTableLib
+
+[Sources]
+  RamPartitionTableLib.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  Silicon/Qualcomm/KodiakPkg/KodiakPkg.dec
+
+[LibraryClasses]
+  BaseLib
+  DebugLib

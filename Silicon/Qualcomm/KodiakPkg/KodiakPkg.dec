@@ -35,3 +35,14 @@
 
   gQcomKodiakPlatformTokenSpaceGuid.PcdPlatformVersionMajor|0x0|UINT32|0x0000011E
   gQcomKodiakPlatformTokenSpaceGuid.PcdPlatformVersionMinor|0x0|UINT32|0x0000011F
+
+[LibraryClasses]
+  ## @libraryclass  Reads the SMEM usable RAM partition table.
+  RamPartitionTableLib|Include/Library/RamPartitionTableLib.h
+
+[PcdsFixedAtBuild]
+  ## Physical base address of the SMEM region (SoC-specific).
+  gQcomKodiakPlatformTokenSpaceGuid.PcdSmemBaseAddress|0x0|UINT64|0x00000120
+
+[Includes]
+  Include
